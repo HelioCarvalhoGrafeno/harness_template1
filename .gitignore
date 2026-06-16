@@ -1,0 +1,68 @@
+# ---- Segredos / credenciais (NUNCA versionar) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.*
+*-secret*
+.netrc
+
+# ---- Claude Code: configs locais/sensíveis ----
+# settings.local.json = overrides pessoais; claude_code_config.json pode conter tokens de MCP server.
+.claude/settings.local.json
+.claude/claude_code_config.json
+.claude/*.local.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+.installed.cfg
+*.egg
+
+# ---- Ambientes virtuais ----
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---- Ferramentas / caches ----
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.cache/
+
+# ---- Poetry ----
+# Mantém pyproject.toml + poetry.lock versionados; ignora artefatos de install local.
+poetry.toml
+
+# ---- IDE / editores ----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ---- SO ----
+.DS_Store
+Thumbs.db
+
+# ---- Sentinels temporários dos hooks ----
+/tmp/claude-lint-pending-*
